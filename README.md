@@ -1,5 +1,3 @@
-<img width="316" height="263" alt="Localflow node with multiple inputs and outputs" src="https://github.com/user-attachments/assets/604b6012-28ec-41b2-8b18-f111181fe824" />
-
 # Localflow
 
 `node-red-contrib-localflow`
