@@ -1,0 +1,131 @@
+/* Localflow collapsed-group presentation. */
+
+g.red-ui-flow-group.localflow-collapsed-group,
+g.red-ui-flow-node-group.localflow-collapsed-member,
+g.red-ui-flow-link.localflow-hidden-link {
+    display: none !important;
+}
+
+g.red-ui-flow-node-group.localflow-collapsed-boundary > rect.red-ui-flow-node,
+g.red-ui-flow-node-group.localflow-collapsed-boundary > .red-ui-flow-node-icon-group,
+g.red-ui-flow-node-group.localflow-collapsed-boundary > .red-ui-flow-node-label,
+g.red-ui-flow-node-group.localflow-collapsed-boundary > .red-ui-flow-node-status,
+g.red-ui-flow-node-group.localflow-collapsed-boundary > .red-ui-flow-node-status-group,
+g.red-ui-flow-node-group.localflow-collapsed-boundary > .red-ui-flow-node-highlight,
+g.red-ui-flow-node-group.localflow-collapsed-boundary > .red-ui-flow-node-changed,
+g.red-ui-flow-node-group.localflow-collapsed-boundary > .red-ui-flow-node-error {
+    display: none !important;
+    pointer-events: none !important;
+}
+
+g.red-ui-flow-node-group.localflow-collapsed-boundary.localflow-boundary-input .red-ui-flow-port-output,
+g.red-ui-flow-node-group.localflow-collapsed-boundary.localflow-boundary-input .port_output,
+g.red-ui-flow-node-group.localflow-collapsed-boundary.localflow-boundary-output .red-ui-flow-port-input,
+g.red-ui-flow-node-group.localflow-collapsed-boundary.localflow-boundary-output .port_input {
+    display: none !important;
+}
+
+g.red-ui-flow-node-group.localflow-collapsed-boundary.localflow-boundary-input .red-ui-flow-port-input,
+g.red-ui-flow-node-group.localflow-collapsed-boundary.localflow-boundary-input .port_input,
+g.red-ui-flow-node-group.localflow-collapsed-boundary.localflow-boundary-output .red-ui-flow-port-output,
+g.red-ui-flow-node-group.localflow-collapsed-boundary.localflow-boundary-output .port_output {
+    display: inline !important;
+}
+
+g.red-ui-flow-node-group.localflow-editor-boundary > rect.red-ui-flow-node {
+    fill: #c7def1 !important;
+    stroke: #8aa9c2 !important;
+    rx: 15px;
+}
+
+g.red-ui-flow-node-group.localflow-editor-boundary.localflow-boundary-input .red-ui-flow-port-input,
+g.red-ui-flow-node-group.localflow-editor-boundary.localflow-boundary-input .port_input,
+g.red-ui-flow-node-group.localflow-editor-boundary.localflow-boundary-output .red-ui-flow-port-output,
+g.red-ui-flow-node-group.localflow-editor-boundary.localflow-boundary-output .port_output {
+    display: none !important;
+}
+
+.localflow-workspace-toolbar {
+    align-items: center;
+    display: inline-flex;
+    gap: 5px;
+    white-space: nowrap;
+}
+
+.localflow-toolbar-spinner {
+    align-items: center;
+    display: inline-flex;
+    gap: 5px;
+}
+
+.localflow-toolbar-spinner .spinner-value {
+    min-width: 24px;
+    text-align: center;
+}
+
+.localflow-workspace-toolbar .localflow-delete {
+    color: var(--red-ui-text-color-error, #b53c3c);
+}
+
+.localflow-explorer-owner-hidden,
+.localflow-explorer-proxy-hidden,
+.localflow-explorer-owner-hidden-row,
+.localflow-explorer-proxy-hidden-row {
+    display: none !important;
+}
+
+.localflow-explorer-localflow {
+    font-weight: 500;
+}
+
+.localflow-explorer-boundary .red-ui-node-label {
+    font-weight: 400;
+}
+
+.red-ui-sidebar-info.localflow-managed-selection
+    .red-ui-sidebar-header > span:first-child {
+    display: none !important;
+}
+
+.localflow-managed-link-editor .node-input-link-row,
+.localflow-managed-link-editor .node-input-link-rows {
+    display: none !important;
+}
+
+.localflow-appearance-summary {
+    color: var(--red-ui-secondary-text-color, #666);
+    margin: 4px 0 14px 145px;
+}
+
+.localflow-port-label-section {
+    border-top: 1px solid var(--red-ui-form-input-border-color, #ddd);
+    margin-top: 14px;
+    padding-top: 12px;
+}
+
+.localflow-port-label-heading {
+    font-weight: 600;
+    margin: 12px 0 8px 145px;
+}
+
+.localflow-port-label-row {
+    align-items: center;
+    display: flex;
+    margin-bottom: 8px;
+}
+
+.localflow-port-label-row > label {
+    margin-right: 10px;
+    text-align: right;
+    width: 135px;
+}
+
+.localflow-port-label-row > input {
+    flex: 1;
+    min-width: 0;
+}
+
+.localflow-empty-ports {
+    color: var(--red-ui-secondary-text-color, #777);
+    margin: 5px 0 10px 145px;
+}

@@ -1,0 +1,52 @@
+{
+  "name": "node-red-contrib-localflow",
+  "version": "1.0.0",
+  "description": "Turn native Node-RED groups into compact, editable Localflow nodes while keeping their contents in the original flow.",
+  "keywords": [
+    "node-red",
+    "node-red-plugin",
+    "node-red-contrib",
+    "editor",
+    "localflow",
+    "groups",
+    "flows",
+    "inputs"
+  ],
+  "homepage": "https://github.com/Roberto0o/node-red-contrib-localflow#readme",
+  "bugs": {
+    "url": "https://github.com/Roberto0o/node-red-contrib-localflow/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Roberto0o/node-red-contrib-localflow.git"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Robert W. (Robert0)",
+    "url": "https://github.com/Roberto0o"
+  },
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "test": "node --test test/model.test.js test/runtime.test.js test/controller.test.js test/nodes.test.js test/bootstrap.test.mjs && node --check localflow.js && node --check runtime/nodes.js && node --check resources/localflow-bootstrap.mjs && node --check resources/localflow-model.js && node --check resources/localflow-view.js && node --check resources/localflow-explorer.js && node --check resources/localflow-clipboard.js && node --check resources/localflow-editor.js && node --check resources/localflow-context.js && node --check resources/localflow-workspace.js && node --check resources/localflow-controller.js && node --check resources/localflow-nodes.js"
+  },
+  "files": [
+    "localflow.js",
+    "localflow.html",
+    "localflow-plugin.html",
+    "runtime",
+    "resources",
+    "README.md",
+    "LICENSE"
+  ],
+  "node-red": {
+    "version": ">=5.0.0",
+    "nodes": {
+      "localflow": "localflow.js"
+    },
+    "plugins": {
+      "localflow-editor": "localflow-plugin.html"
+    }
+  }
+}
