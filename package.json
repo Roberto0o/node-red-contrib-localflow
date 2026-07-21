@@ -1,6 +1,6 @@
 {
   "name": "node-red-contrib-localflow",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turn native Node-RED groups into compact, editable Localflow nodes while keeping their contents in the original flow.",
   "keywords": [
     "node-red",
